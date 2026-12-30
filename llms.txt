@@ -11,7 +11,7 @@
 - WhatsApp: +55 64 99287-2934 (https://wa.me/5564992872934)
 - Instagram: @larosedecoracoes (https://www.instagram.com/larosedecoracoes/)
 - Google Maps: https://maps.app.goo.gl/mBNBMQ8FbpMbUGFz8
-- Site: https://laroseeventos.netlify.app/
+- Site: https://laroseventoss.com.br/
 
 ## Serviços
 
@@ -31,6 +31,11 @@
 
 ## Páginas
 
-- [Página inicial](https://laroseeventos.netlify.app/): serviços, galeria de eventos, depoimentos de clientes, perguntas frequentes e localização.
-- [Galeria de eventos](https://laroseeventos.netlify.app/#portfolio): fotos de casamentos, festas de 15 anos e arranjos realizados.
-- [Contato e localização](https://laroseeventos.netlify.app/#localizacao): endereço, mapa e WhatsApp.
+- [Página inicial](https://laroseventoss.com.br/): serviços, galeria de eventos, depoimentos de clientes, perguntas frequentes e localização.
+- [Decoração de casamento](https://laroseventoss.com.br/decoracao-de-casamento/): Decoração de cerimônia e recepção de casamento, com altar, passarela, mesa de bolo, mesas dos convidados e arranjos florais.
+- [Decoração de casamento ao ar livre](https://laroseventoss.com.br/casamento-ao-ar-livre/): Decoração de cerimônias e recepções ao ar livre em jardins, campo e fazendas, com arcos de flores, passarelas, tendas e iluminação.
+- [Decoração de festa de 15 anos](https://laroseventoss.com.br/decoracao-de-15-anos/): Decoração de festas de 15 anos, com cenário principal, mesa de bolo e doces, balões, arranjos florais e iluminação cênica.
+- [Arranjos florais](https://laroseventoss.com.br/arranjos-florais/): Arranjos florais para eventos: centros de mesa, altares, portais, painéis de flores e arranjos suspensos.
+- [Decoração de eventos sociais](https://laroseventoss.com.br/decoracao-de-eventos/): Ambientação para jantares, recepções e celebrações especiais, com mesa posta, lounge e arranjos florais.
+- [Galeria de eventos](https://laroseventoss.com.br/#portfolio): fotos de casamentos, festas de 15 anos e arranjos realizados.
+- [Contato e localização](https://laroseventoss.com.br/#localizacao): endereço, mapa e WhatsApp.

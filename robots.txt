@@ -1,4 +1,4 @@
-# La Rose Decorações - https://laroseeventos.netlify.app/
+# La Rose Decorações - https://laroseventoss.com.br/
 # Site aberto para buscadores e assistentes de IA.
 
 User-agent: *
@@ -35,4 +35,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://laroseeventos.netlify.app/sitemap.xml
+Sitemap: https://laroseventoss.com.br/sitemap.xml
